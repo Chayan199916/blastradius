@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blastradius"
+version = "0.1.0"
+description = "A local permissions reachability analyzer"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy<2",
+    "python-graphblas>=2024.2,<2025",
+    "pyyaml>=5.4",
+    "rich>=13",
+    "typer>=0.12,<1",
+]
+
+[project.scripts]
+blastradius = "blastradius.cli:app"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

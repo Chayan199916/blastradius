@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.coverage
+.DS_Store
+build/
+dist/
+*.egg-info/
+.env
+# Keep local permission snapshots and generated exports out of version control.
+scratch/
